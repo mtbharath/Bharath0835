@@ -1,0 +1,94 @@
+[
+    {
+        "id":1,
+        "name":"Chicken Mandi",
+        "price":800,
+        "image":"chicken mandi.jpg"
+    },
+    {
+        "id":2,
+        "name":"Grill",
+        "price":400,
+        "image":"grill.jpg"
+    },{
+        "id":3,
+        "name":"Chicken Gravy",
+        "price":120,
+        "image":"chicken gravy.jpg"
+    },{
+        "id":4,
+        "name":"Chicken Biriyani",
+        "price":130,
+        "image":"chicken biriyani.jpg"
+    },{
+        "id":5,
+        "name":"Chicken Leg",
+        "price":80,
+        "image":"chicken Leg.jpg"
+    },{
+        "id":6,
+        "name":"Chicken Plater",
+        "price":500,
+        "image":"chicken plater.jpg"
+    },{
+        "id":7,
+        "name":"Fish Biriyani",
+        "price":150,
+        "image":"fish biriyani.jpg"
+    },{
+        "id":8,
+        "name":"Fish Fry",
+        "price":100,
+        "image":"fish fry.jpg"
+    },{
+        "id":9,
+        "name":"Hydrabad Biriyani",
+        "price":150,
+        "image":"hydrabad biriyani.jpg"
+    },{
+        "id":10,
+        "name":"Loli Pop",
+        "price":100,
+        "image":"loli pop.jpg"
+    },{
+        "id":11,
+        "name":"Mutton Gravy",
+        "price":150,
+        "image":"mutton gravy.jpg"
+    },{
+        "id":12,
+        "name":"Sheck Kebab",
+        "price":120,
+        "image":"sheck kebab.jpg"
+    },{
+        "id":13,
+        "name":"Tandori ",
+        "price":350,
+        "image":"tandori.jpg"
+    },{
+        "id":14,
+        "name":"Noon Rotti",
+        "price":60,
+        "image":"noan.jpg"
+    },{
+        "id":15,
+        "name":"Dosa",
+        "price":40,
+        "image":"dosa.jpg"
+    },{
+        "id":16,
+        "name":"Chapati",
+        "price":30,
+        "image":"chapati.jpg"
+    },{
+        "id":17,
+        "name":"Idli",
+        "price":40,
+        "image":"idli.jpg"
+    },{
+        "id":18,
+        "name":"Kal Dosa",
+        "price":40,
+        "image":"kal dosa.jpg"
+    }
+]

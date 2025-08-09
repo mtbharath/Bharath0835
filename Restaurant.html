@@ -1,0 +1,66 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" type="x-icon" href="restaurant.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Restaurant.css">
+</head>
+<body class="showCart">
+    <nav>
+        <div class="logo"><a href="#"><img class="restaurant" src="restaurant.png" alt="icons"> In Suvai Unavagam</a></div>
+        <ul id="menuList">
+            <li><a href="#">Menu</a></li>
+            <li><a href="hours.html">Working Hours</a></li>
+            <li><a href="contact us.html">Contact Us</a></li>
+        </ul>
+        <div class="menu-icon">
+            <i class="bi bi-list" onclick="toggleMenu()"></i>
+        </div>
+    </nav>
+    <br><br><br>
+         <div class="container">
+            <header>
+                <div class="title">Food Menu</div>
+                <div class="icon-cart"><i class="bi bi-list-ul"></i>
+                    <span>0</span>
+                </div>
+            </header>
+            <div class="listProduct">
+                <div class="item">
+                    <img src="mixed mandhi.jpg" alt=""><br><br>
+                    <h2>Mixed Mandi</h2>
+                    <div class="price">₹ 1200</div>
+                    <button class="addCart">Place Your Order</button>
+                </div>
+            </div>
+         </div>
+         <div class="cartTab">
+            <h1>Menu Card</h1>
+            <div class="listCart">
+                <div class="items">
+                    <div class="image"><img src="mixed mandhi.jpg" alt=""></div>
+                    <div class="name">Mixed Mandi</div>
+                </div>
+                <div class="totalPrice">₹ 1200</div>
+                <div class="quantity">
+                    <span class="minus"><</span>
+                    <span>1</span>
+                    <span class="plus">></span>
+                </div>
+            </div>
+            <div class="btn">
+                <button class="close">Close</button> 
+            </div>
+         </div>
+         <br><br>
+    <hr>
+    <br><br>
+    <footer>
+    <p class="Copyright">Copyright &copy; In Suvai Unavagam</p>
+   <br>
+   </footer>
+   <script src="Restaurant.js"></script>
+</body>
+</html>
